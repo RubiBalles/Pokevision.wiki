@@ -1,1 +1,1 @@
-[Prueba](1. Introducció)
+[Prueba](Introducció)
