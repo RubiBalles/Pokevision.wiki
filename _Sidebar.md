@@ -1,7 +1,7 @@
-# Aviso Legal
+# Avís Legal
 
-Este proyecto utiliza información y productos relacionados con The Pokémon Company exclusivamente con fines académicos y sin ánimo de lucro. Todos los derechos sobre nombres, imágenes, logotipos y otros elementos relacionados con Pokémon pertenecen a sus respectivos propietarios.
+Aquest projecte utilitza informació i productes relacionats amb The Pokémon Company exclusivament amb finalitats acadèmiques i sense ànim de lucre. Tots els drets sobre noms, imatges, logotips i altres elements relacionats amb Pokémon pertanyen als seus propietaris respectius.
 
-El uso de este material se realiza únicamente con el propósito de análisis, estudio e investigación, sin intención de afectar los derechos de propiedad intelectual ni de obtener beneficios económicos.
+L'ús d'aquest material es fa únicament amb l'objectiu d'analitzar, estudiar i investigar, sense intenció d'afectar els drets de propietat intel·lectual ni d'obtenir beneficis econòmics.
 
-Si The Pokémon Company o cualquier titular de derechos considera que el uso de este contenido es inapropiado, estamos dispuestos a revisar y modificar el material según corresponda.
+Si The Pokémon Company o qualsevol titular de drets considereu que l'ús d'aquest contingut és inapropiat, estem disposats a revisar i modificar el material segons correspongui.
