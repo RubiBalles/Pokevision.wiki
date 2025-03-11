@@ -1,1 +1,1 @@
-Este trabajo ha sido realizado por Miquel Ángel Montero Pazmiño y Rubén Ballesteros Jiménez
+Aquest treball ha estat realitzat per Miquel Ángel Montero Pazmiño i Rubén Ballesteros Jiménez
