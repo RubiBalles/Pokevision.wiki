@@ -1,1 +1,1 @@
-# Welcome to the Pokevision wiki!
+# Bienvenidos a la wiki de Pokevision!
