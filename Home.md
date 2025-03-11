@@ -1,3 +1,3 @@
-# Bienvenidos a la wiki de Pokevision!
-Este trabajo es fruto de una práctica de la asignatura [GDIE](https://estudis.uib.es/es/estudis-de-grau/grau/informatica/GIN2-P/21753/).
-En él, se ha buscado traer una simulación parecida a la experiencia del juego Pokemon Go utilizando elementos multimedia e inteligencia artificial.
+# Benvinguts a la wiki de Pokevision!
+Aquest treball és fruit d'una pràctica de l'assignatura [GDIE](https://estudis.uib.es/es/estudis-de-grau/grau/informatica/GIN2-P/21753/).
+S'hi ha cercat realitzar una simulació semblant a l'experiència del joc Pokemon Go utilitzant elements multimèdia i intel·ligència artificial.
