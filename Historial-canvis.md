@@ -1,5 +1,6 @@
 # P1
-
+* [18/03/25] Comentari: Entrega de la P1 amb documentació
+* [18/03-1/04] Comentari: Canvis en html,css,js i wiki per millorar el responsive i la funcionalitat de la web.
 # P2
 [15/04/25]
 Comentari: Aixo es una primera versió
