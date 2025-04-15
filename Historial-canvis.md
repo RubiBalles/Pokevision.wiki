@@ -1,0 +1,1 @@
+# Historial de canvis al llarg de la pràctica
