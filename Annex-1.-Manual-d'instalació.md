@@ -14,7 +14,7 @@ El fitxer de configuració del Supervisor es troba a:
 /etc/supervisor/conf.d/supervisord.conf
 ```
 
-A continuació, tens un exemple de configuració per una aplicació Node.js:
+A continuació, un exemple de configuració per una aplicació Node.js:
 
 ```ini
 # Exemple de programa Node.js
