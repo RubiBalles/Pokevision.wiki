@@ -25,6 +25,7 @@ No, Pokevision funciona des del navegador web. Només cal accedir a la pàgina o
 Actualment, Suecia i Tòquio.
 
 * **Hi ha diferents Pokémons en cada ruta?**
+
 Exactament. Cada ruta té una selecció única de Pokémons que apareixen de manera aleatòria segons l'habitat al llarg del vídeo, afegint varietat i sorpresa a cada experiència.
 
 * **És necessari tenir coneixements previs de Pokémon per jugar?**
