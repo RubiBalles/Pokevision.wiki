@@ -1,5 +1,83 @@
 # 1. Descarga
 
+### Requisits previs
+
+Abans de començar, assegura-se que el servidor té el sistema operatiu actualitzat:
+
+```bash
+sudo apt update
+```
+
+### Instal·lar Node.js
+
+Per instal·lar una versió moderna de Node.js (via NodeSource):
+
+```bash
+curl -fsSL https://deb.nodesource.com/setup_23.x | sudo -E bash -
+sudo apt-get install -y nodejs
+```
+
+Això instal·la dos programes importants:
+
+- `node`: l’intèrpret de JavaScript.
+- `npm`: el gestor de paquets de Node.js.
+
+---
+
+### Crear l’estructura de l' aplicació
+
+Executar al servidor:
+
+```bash
+mkdir -p ~/app/public
+cd ~/app
+```
+
+#### Exemple de fitxer `index.js`:
+
+```js
+const express = require('express');
+const app = express();
+const port = process.env.PORT || 80;
+
+app.use(express.static('public'));
+
+app.get('/', (req, res) => {
+  res.send('Hola món!');
+});
+
+app.listen(port, () => {
+  console.log(`Servidor actiu al port ${port}`);
+});
+```
+
+#### Crear el fitxer `package.json`
+
+Crear amb:
+
+```bash
+npm init -y
+```
+
+I després instal·lar les dependències:
+
+```bash
+npm install --save express
+```
+
+---
+
+### Executar l'aplicació manualment
+
+```bash
+node index.js
+```
+
+Accedir a l'aplicació des del navegador:
+
+```
+https://prova.ltim.uib.es
+```
 # 2. Instalació paquests npm
 Una vegada estigui instal·lat Node.js i es tengui accés al servidor, es podràn instal·lar biblioteques i mòduls mitjançant **npm**, el gestor de paquets de Node.js.
 
