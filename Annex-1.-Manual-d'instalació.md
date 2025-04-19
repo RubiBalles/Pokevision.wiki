@@ -1,7 +1,7 @@
 # 1. Descarga
 
 # 2. Instalació paquests npm
-Una vegada esigui instal·lat Node.js i es tengui accés al servidor, es podràn instal·lar biblioteques i mòduls mitjançant **npm**, el gestor de paquets de Node.js.
+Una vegada estigui instal·lat Node.js i es tengui accés al servidor, es podràn instal·lar biblioteques i mòduls mitjançant **npm**, el gestor de paquets de Node.js.
 
 ---
 
