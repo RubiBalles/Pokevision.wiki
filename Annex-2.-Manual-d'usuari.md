@@ -12,17 +12,21 @@ Al cos de la web, l'usuari tindrà el vídeo que hagi seleccionat en reproducci�
 
 # FAQ
 
-* Què necessit per utilitzar Pokevision?
+* **Què necessit per utilitzar Pokevision?**
+
 Per gaudir de Pokevision, necessites dos dispositius: un dispositiu principal (com una Smart TV, ordinador o tauleta gran) per visualitzar el vídeo i interactuar amb l'experiència, i un dispositiu secundari (com un mòbil o una tauleta) per controlar la reproducció i interactuar amb el joc.
 
-*  He de descarregar alguna aplicació?
+*  **He de descarregar alguna aplicació?**
+
 No, Pokevision funciona des del navegador web. Només cal accedir a la pàgina oficial tant des del dispositiu principal com des del secundari i seguir les instruccions per connectar-los.
 
-* Quines rutes hi ha?
+* **Quines rutes hi ha?**
+
 Actualment, Suecia i Tòquio.
 
-* Hi ha diferents Pokémons en cada ruta?
-Exactament. Cada ruta té una selecció única de Pokémons que apareixen de manera aleatòria al llarg del vídeo, afegint varietat i sorpresa a cada experiència.
+* **Hi ha diferents Pokémons en cada ruta?**
+Exactament. Cada ruta té una selecció única de Pokémons que apareixen de manera aleatòria segons l'habitat al llarg del vídeo, afegint varietat i sorpresa a cada experiència.
 
-* És necessari tenir coneixements previs de Pokémon per jugar?
+* **És necessari tenir coneixements previs de Pokémon per jugar?**
+
 No és necessari. Pokevision està pensat tant per fans del món Pokémon com per nous usuaris. A més, tens accés a una guia oficial i un panell amb tota la informació de cada Pokémon.
