@@ -4,10 +4,9 @@ Pokevision és una web amb un reproductor de vídeos que cerca simular l'experi�
 # Elements per pantalla i funcionalitat
 
 * Dispositiu principal: En aquest dispositiu, a la barra de navegació, l'usuari podrà accedir a la guia oficial de Pokémon, on podrà veure totes les estadístiques i dades dels Pokémons. També podrà accedir a una web amb models 3D dels diferents Pokémon.
-
 Al cos de la web, l'usuari tindrà el vídeo que hagi seleccionat en reproducció, les estadístiques dels Pokémons que li vagin apareixent en un panell, i l'equip Pokémon que anirà formant a mesura que vagi caçant pokémons. Si l'usuari clika en un Pokémon, les seves característiques es mostraran per pantalla en el panell.
 
-* Dispositiu secundari: En aquest dispositiu, l'usuari podrà triar el vídeo de la ruta que vulgui veure, seleccionar la música de fons, la qualitat del vídeo i podrà simular el llançament de pokeballs a l'hora de caçar el Pokémon que aparegui a la pantalla.
+* Dispositiu secundari: En aquest dispositiu, l'usuari podrà triar el vídeo de la ruta que vulgui veure, seleccionar la música de fons, la qualitat del vídeo i quan aparegui un Pokémon podrà simular el llançament de pokeballs a l'hora de caçar-lo.
 
 
 # FAQ
