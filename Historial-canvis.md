@@ -9,6 +9,7 @@ S'han afegit els següents per poder realitzar el control remot amb un dispositi
 * DragPokeball.js: Aquest script permet realitzar l'animació de llançament quan l'usuari faci el llançament de la Pokeball.
 * SpinPokeball.js: Aquest script permet que una Pokéball giri en ser pressionada i s'aturi en deixar-la anar.
 * controlremoto.js: Script que permet ocultar els controls i mostrar l'escena del llançament de la pokeball
+
 [19/04/25]
-Comentari: S'ha afegit el manual d'usuari.
+Comentari: S'ha afegit el manual d'usuari i d'instal·lació.
 # P3
