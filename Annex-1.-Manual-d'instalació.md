@@ -1,6 +1,93 @@
 # 1. Descarga
 
 # 2. Instalació paquests npm
+Una vegada esigui instal·lat Node.js i es tengui accés al servidor, es podràn instal·lar biblioteques i mòduls mitjançant **npm**, el gestor de paquets de Node.js.
+
+---
+
+### 1. Inicialitzar el projecte
+
+Des del directori de l' aplicació:
+
+```bash
+npm init
+```
+
+Això generarà el fitxer `package.json`, que descriu l' aplicació i les seves dependències. Es poden acceptar les opcions per defecte o personalitzar-les.
+
+---
+
+### 2. Instal·lar un paquet
+
+Per afegir paquets a l' aplicació:
+
+```bash
+npm install --save express
+```
+
+L’opció `--save` afegeix el paquet com a dependència al fitxer `package.json`.
+
+Exemples útils:
+
+```bash
+npm install --save is-prime
+npm install --save socket.io
+```
+
+---
+
+### 3. Exemple de `package.json`
+
+```json
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "Exemple d'aplicació amb Node.js",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Ruben i Montero",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "is-prime": "^1.0.1",
+    "socket.io": "^4.7.2"
+  }
+}
+```
+
+---
+
+### 4. Comprovar instal·lació
+
+Una vegada instal·lats els paquets, es poden veure les dependències amb:
+
+```bash
+npm list
+```
+---
+
+### 5. Ignorar carpetes innecessàries
+
+Afegir `node_modules` a `.gitignore` si per Git:
+
+**`.gitignore`**
+```
+node_modules/
+```
+---
+
+### 6. Executar el projecte
+
+Amb tot configurat:
+
+```bash
+node index.js
+```
+
+---
 
 # 3. Configuració supervisord
 
