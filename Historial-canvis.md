@@ -12,6 +12,7 @@ S'han afegit els següents per poder realitzar el control remot amb un dispositi
 
 [19/04/25]
 Comentari: S'ha afegit el manual d'usuari i d'instal·lació. S'han realitzat modificacion a JS per efectes css.
+
 [23/04/25]
 Comentari: S'han implementat les comunicacions amb el sockets. Aixo inclou tots els js i modificacions necessaries.
 # P3
