@@ -11,5 +11,7 @@ S'han afegit els següents per poder realitzar el control remot amb un dispositi
 * controlremoto.js: Script que permet ocultar els controls i mostrar l'escena del llançament de la pokeball
 
 [19/04/25]
-Comentari: S'ha afegit el manual d'usuari i d'instal·lació.
+Comentari: S'ha afegit el manual d'usuari i d'instal·lació. S'han realitzat modificacion a JS per efectes css.
+[23/04/25]
+Comentari: S'han implementat les comunicacions amb el sockets. Aixo inclou tots els js i modificacions necessaries.
 # P3
