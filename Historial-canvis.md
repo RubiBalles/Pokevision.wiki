@@ -15,4 +15,8 @@ Comentari: S'ha afegit el manual d'usuari i d'instal·lació. S'han realitzat mo
 
 [23/04/25]
 Comentari: S'han implementat les comunicacions amb el sockets. Aixo inclou tots els js i modificacions necessaries.
+
+
+[25/04/25]
+Comentari: Actualització de la wiki, merge al main amb tots els canvis al JS  necessaris per al funcionament.
 # P3
