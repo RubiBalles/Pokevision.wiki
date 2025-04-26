@@ -12,17 +12,17 @@ S'han afegit els següents per poder realitzar el control remot amb un dispositi
 
 [19/04/25]
 Comentari: S'ha afegit el manual d'usuari i d'instal·lació. S'han realitzat modificacion a JS per efectes css.
-ADD: Socket.io
-UPDATED: changes in styles of videos
-UPDATED: control remoto v1
+* ADD: Socket.io
+* UPDATED: changes in styles of videos
+* UPDATED: control remoto v1
 
 [23/04/25]
 Comentari: S'han implementat les comunicacions amb el sockets. Aixo inclou tots els js i modificacions necessaries.
-ADD: Controler msg via sockets
-ADD: Basic Controller Working
-UPDATED: HTML whithout javascript
-ADD: Controller detect pokemon event
-FIX: No token
+* ADD: Controler msg via sockets
+* ADD: Basic Controller Working
+* UPDATED: HTML whithout javascript
+* ADD: Controller detect pokemon event
+* FIX: No token
 
 [25/04/25]
 Comentari: Actualització de la wiki, merge al main amb tots els canvis al JS  necessaris per al funcionament.
