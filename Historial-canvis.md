@@ -26,4 +26,6 @@ Comentari: S'han implementat les comunicacions amb el sockets. Aixo inclou tots 
 
 [25/04/25]
 Comentari: Actualització de la wiki, merge al main amb tots els canvis al JS  necessaris per al funcionament.
+
+*Canvis respecte a l'exposició:* S'han arreglat els errors que sortien sobre l'audio d'aparició del Pokémon, s'ha arreglat l'error que hi havia a la cridada del JS per girar la Pokeball.
 # P3
