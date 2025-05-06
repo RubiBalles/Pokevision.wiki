@@ -2,9 +2,12 @@
 Pokevision és una web amb un reproductor de vídeos que cerca simular l'experiència del famós joc Pokemon Go, amb la diferència que pots gaudir de diferents tours per diverses ciutats del món i "visitar-les" des de casa al dispositiu mòbil. Pokevision busca la màxima comoditat i interactivitat amb l'usuari i per això, podràs connectar un segon dispositiu a la pantalla principal. Amb aquest segon dispositiu, podràs controlar el vídeo (música, vídeo a triar, etc) i realitzar la interactivitat a l'hora de capturar el Pokémon!.
 
 # Elements per pantalla i funcionalitat
-
+Per un únic dispositiu:
+A la barra de navegació, l'usuari podrà accedir a la guia oficial de Pokémon, on podrà veure totes les estadístiques i dades dels Pokémons. També podrà accedir a una web amb models 3D dels diferents Pokémon.
+Al cos de la web, l'usuari tindrà el vídeo que hagi seleccionat en reproducció, les estadístiques dels Pokémons que li vagin apareixent en un panell, i l'equip Pokémon que anirà formant a mesura que vagi caçant pokémons. Per caçar els Pokémons, l'usuari haurà de clikar damunt ell i es reproduirà una animació. Si l'usuari clika en un Pokémon que ha capturat, les seves característiques es mostraran per pantalla en el panell. L'usuari podrà triar el vídeo de la ruta que vulgui veure, seleccionar la música de fons, la qualitat del vídeo.
+Per dos dispositius:
 * Dispositiu principal: En aquest dispositiu, a la barra de navegació, l'usuari podrà accedir a la guia oficial de Pokémon, on podrà veure totes les estadístiques i dades dels Pokémons. També podrà accedir a una web amb models 3D dels diferents Pokémon.
-Al cos de la web, l'usuari tindrà el vídeo que hagi seleccionat en reproducció, les estadístiques dels Pokémons que li vagin apareixent en un panell, i l'equip Pokémon que anirà formant a mesura que vagi caçant pokémons. Si l'usuari clika en un Pokémon, les seves característiques es mostraran per pantalla en el panell.
+Al cos de la web, l'usuari tindrà el vídeo que hagi seleccionat en reproducció, les estadístiques dels Pokémons que li vagin apareixent en un panell, i l'equip Pokémon que anirà formant a mesura que vagi caçant pokémons. Si l'usuari clika en un Pokémon que ha capturat, les seves característiques es mostraran per pantalla en el panell.
 
 * Dispositiu secundari: En aquest dispositiu, l'usuari podrà triar el vídeo de la ruta que vulgui veure, seleccionar la música de fons, la qualitat del vídeo i quan aparegui un Pokémon podrà simular el llançament de pokeballs a l'hora de caçar-lo.
 
