@@ -1,5 +1,5 @@
 # ¿Qué es Pokevision?
-Pokevision és una web amb un reproductor de vídeos que cerca simular l'experiència del famós joc Pokemon Go, amb la diferència que pots gaudir de diferents tours per diverses ciutats del món i "visitar-les" des de casa al dispositiu mòbil. Pokevision busca la màxima comoditat i interactivitat amb l'usuari i per això, hauràs de connectar un segon dispositiu a la pantalla principal. Amb aquest segon dispositiu, podràs controlar el vídeo (música, vídeo a triar, etc) i realitzar la interactivitat a l'hora de capturar el Pokémon!.
+Pokevision és una web amb un reproductor de vídeos que cerca simular l'experiència del famós joc Pokemon Go, amb la diferència que pots gaudir de diferents tours per diverses ciutats del món i "visitar-les" des de casa al dispositiu mòbil. Pokevision busca la màxima comoditat i interactivitat amb l'usuari i per això, podràs connectar un segon dispositiu a la pantalla principal. Amb aquest segon dispositiu, podràs controlar el vídeo (música, vídeo a triar, etc) i realitzar la interactivitat a l'hora de capturar el Pokémon!.
 
 # Elements per pantalla i funcionalitat
 
@@ -13,7 +13,9 @@ Al cos de la web, l'usuari tindrà el vídeo que hagi seleccionat en reproducci�
 
 * **Què necessit per utilitzar Pokevision?**
 
-Per gaudir de Pokevision, necessites dos dispositius: un dispositiu principal (com una Smart TV, ordinador o tauleta gran) per visualitzar el vídeo i interactuar amb l'experiència, i un dispositiu secundari (com un mòbil o una tauleta) per controlar la reproducció i interactuar amb el joc.
+Per gaudir de Pokevision, ho pots fer de dues: 
+* Amb un unic  dispositiu:  Podràs visualitzar el vídeo i interactuar amb la pantalla i Pokémons.
+* Amb dos dispositius: Un dispositiu principal (com una Smart TV, ordinador o tauleta gran) per visualitzar el vídeo i interactuar amb l'experiència, i un dispositiu secundari (com un mòbil o una tauleta) per controlar la reproducció i interactuar amb el joc.
 
 *  **He de descarregar alguna aplicació?**
 
