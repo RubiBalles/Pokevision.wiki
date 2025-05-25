@@ -29,3 +29,13 @@ Comentari: Actualització de la wiki, merge al main amb tots els canvis al JS  n
 
 **Canvis respecte a l'exposició:** S'han arreglat els errors que sortien sobre l'audio d'aparició del Pokémon, s'ha arreglat l'error que hi havia a la cridada del JS per girar la Pokeball.
 # P3
+[25/05/25]
+Implementació dels reproductors DASH.js y HLS.js
+* REMOVED: audioPlayer (on es reproduia la música de fons) i els documents javascript
+* ADD: manifest y contingut per dur a terme la reproducció de videos de manera adaptativa
+* UPDATED: complementary changes to set up tracks and socket behaviour with new players
+* ADD: Theta IPFS link selectable as a player
+* ADD: music now inserted into manifest!
+* ADD: Global notifications chat. Now you can see which kind of pokemons users capture in their matches
+* ADD: fullScreen option in controller
+
