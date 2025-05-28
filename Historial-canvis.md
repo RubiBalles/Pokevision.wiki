@@ -28,6 +28,10 @@ Comentari: S'han implementat les comunicacions amb el sockets. Aixo inclou tots 
 Comentari: Actualització de la wiki, merge al main amb tots els canvis al JS  necessaris per al funcionament.
 
 **Canvis respecte a l'exposició:** S'han arreglat els errors que sortien sobre l'audio d'aparició del Pokémon, s'ha arreglat l'error que hi havia a la cridada del JS per girar la Pokeball.
+
+[25/05/25]
+**Canvis per a la recuperació/millora: ** Xat global mitjançant WebSockets i s'ha arreglat la IA Online i ara carreguen les descripcions. La IA online s'ha implementat amb els transformers.js
+
 # P3
 [25/05/25]
 Implementació dels reproductors DASH.js y HLS.js
