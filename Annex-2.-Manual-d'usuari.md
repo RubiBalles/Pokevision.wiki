@@ -51,7 +51,7 @@ Per dos dispositius:
 
 Per gaudir de Pokevision, ho pots fer de dues: 
 * Amb un unic  dispositiu:  Podràs visualitzar el vídeo i interactuar amb la pantalla i Pokémons.
-* Amb dos dispositius: Un dispositiu principal (com una Smart TV, ordinador o tauleta gran) per visualitzar el vídeo i interactuar amb l'experiència, i un dispositiu secundari (com un mòbil o una tauleta) per controlar la reproducció i interactuar amb el joc.
+* Amb dos dispositius: Un dispositiu principal (ordinador o tauleta gran) per visualitzar el vídeo i interactuar amb l'experiència, i un dispositiu secundari (com un mòbil o una tauleta) per controlar la reproducció i interactuar amb el joc.
 
 *  **He de descarregar alguna aplicació?**
 
