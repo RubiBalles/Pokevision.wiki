@@ -6,16 +6,44 @@ Pokevision és una web amb un reproductor de vídeos que cerca simular l'experi�
 Per un únic dispositiu:
 
 * A la barra de navegació:
- >  l'usuari podrà accedir a la guia oficial de Pokémon, on podrà veure totes les estadístiques i dades dels Pokémons. També podrà accedir a una web amb models 3D dels diferents Pokémon.
-Al cos de la web, l'usuari tindrà el vídeo que hagi seleccionat en reproducció, les estadístiques dels Pokémons que li vagin apareixent en un panell, i l'equip Pokémon que anirà formant a mesura que vagi caçant pokémons. Per caçar els Pokémons, l'usuari haurà de clikar damunt ell i es reproduirà una animació. Si l'usuari clika en un Pokémon que ha capturat, les seves característiques es mostraran per pantalla en el panell. L'usuari podrà triar el vídeo de la ruta que vulgui veure, seleccionar la música de fons, la qualitat del vídeo.
+  - Accés a la guia oficial de Pokémon amb estadístiques i dades dels Pokémons.
+  - Enllaç a una web amb models 3D dels diferents Pokémon.
+
+* Al cos de la web:
+  - Reproducció del vídeo seleccionat per l'usuari entre Suïsa i Tòquio.
+  - Panell amb estadístiques dels Pokémons que apareguin durant el vídeo.
+  - Visualització de l’equip Pokémon que l’usuari va formant.
+  - Per capturar un Pokémon:
+    - L’usuari ha de clicar sobre ell.
+    - Es reprodueix una animació de captura.
+  - Si l’usuari clica en un Pokémon capturat:
+    - Es mostren les seves característiques al panell.
+  - Opcions personalitzables:
+    - Triar el vídeo de la ruta desitjada.
+    - Seleccionar la música de fons.
+    - Ajustar la qualitat del vídeo.
+    - Habilitar subtítols en català, castellà i anglès.
+    - Ajustar el volumen.
+    - Elegir el reproductor HLS, Dash o IPFS.
+    - Interectuar amb el xat global.
+
 
 Per dos dispositius:
 
-* Dispositiu principal: En aquest dispositiu, a la barra de navegació, l'usuari podrà accedir a la guia oficial de Pokémon, on podrà veure totes les estadístiques i dades dels Pokémons. També podrà accedir a una web amb models 3D dels diferents Pokémon.
-Al cos de la web, l'usuari tindrà el vídeo que hagi seleccionat en reproducció, les estadístiques dels Pokémons que li vagin apareixent en un panell, i l'equip Pokémon que anirà formant a mesura que vagi caçant pokémons. Si l'usuari clika en un Pokémon que ha capturat, les seves característiques es mostraran per pantalla en el panell.
+* Dispositiu principal: 
+  - Accés a la guia oficial de Pokémon amb estadístiques i dades dels Pokémons.
+  - Enllaç a una web amb models 3D dels diferents Pokémon.
+  - Al cos de la web, l'usuari tindrà el vídeo que hagi seleccionat en reproducció, les estadístiques dels Pokémons que li vagin apareixent en un panell, i l'equip Pokémon que anirà formant a mesura que vagi caçant pokémons.
 
-* Dispositiu secundari: En aquest dispositiu, l'usuari podrà triar el vídeo de la ruta que vulgui veure, seleccionar la música de fons, la qualitat del vídeo i quan aparegui un Pokémon podrà simular el llançament de pokeballs a l'hora de caçar-lo.
-
+* Dispositiu secundari:
+    - Llançar Pokeballs quan apareguin el Pokémon.
+    - Triar el vídeo de la ruta desitjada.
+    - Seleccionar la música de fons.
+    - Ajustar la qualitat del vídeo.
+    - Habilitar subtítols en català, castellà i anglès.
+    - Ajustar el volumen.
+    - Elegir el reproductor HLS, Dash o IPFS.
+    - Interectuar amb el xat global.
 
 # FAQ
 
@@ -31,7 +59,7 @@ No, Pokevision funciona des del navegador web. Només cal accedir a la pàgina o
 
 * **Quines rutes hi ha?**
 
-Actualment, Suecia i Tòquio.
+Actualment, Suïsa i Tòquio.
 
 * **Hi ha diferents Pokémons en cada ruta?**
 
